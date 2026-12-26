@@ -133,7 +133,7 @@ The dashboard provides a summary of Superstore sales performance from January 20
 <!-- Replace the image path with your actual screenshot location -->
 ![Superstore_Analysis](Dashboard/dashboard_screenshot.png)
 
-**Live Dashboard:** [View Interactive Dashboard](ADD_YOUR_LOOKER_STUDIO_LINK_HERE)
+**Live Dashboard:** [View Interactive Dashboard](https://datastudio.google.com/s/uV88AcpJ70g)
 
 ## Business Questions
 
