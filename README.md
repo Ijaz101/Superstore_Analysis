@@ -182,4 +182,4 @@ The analysis helps demonstrate how data analytics and visualization can support 
 
 **Data Analyst Portfolio Project**
 
-GitHub: (github.com/Ijaz101)
+GitHub: [Ijaz101](https://github.com/Ijaz101)
